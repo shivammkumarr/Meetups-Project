@@ -1,0 +1,82 @@
+/* Main List Container */
+.meetup-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Meetup Card Box */
+.meetup-item {
+  background-color: #e6f0ff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 300px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.meetup-item:hover {
+  transform: translateY(-5px);
+}
+
+/* Image Wrapper */
+.meetup-image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  border-bottom: 1px solid #ccc;
+}
+
+/* Text Content */
+.meetup-details {
+  padding: 12px;
+}
+
+.meetup-details h3 {
+  margin: 10px 0 5px;
+  font-size: 1.3rem;
+  color: #003366;
+}
+
+.meetup-details address {
+  font-style: normal;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* Button Section */
+.meetup-actions {
+  padding: 12px;
+  background-color: #f9f9f9;
+}
+
+.meetup-actions .btn {
+  background-color: #007bff;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  display: inline-block;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.meetup-actions .btn:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive Layout */
+@media (max-width: 600px) {
+  .meetup-item {
+    width: 90%;
+  }
+  .meetup-image img {
+    height: 180px;
+  }
+}

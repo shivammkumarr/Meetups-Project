@@ -1,0 +1,21 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Successful</title>
+    <link rel="stylesheet" href="{% static 'meetups/styles/base.css' %}">
+  </head>
+  <body>
+    <section id="main">
+      <div class="content-box">
+        <h1>🎉 Registration Successful!</h1>
+        <p>Thank you for registering for <strong>{{ meetup.title }}</strong>.</p>
+        <p>We’ve added your email successfully. See you at the meetup!</p>
+        <a href="{% url 'all-details' %}">Back to All Meetups</a>
+      </div>
+    </section>
+  </body>
+</html>
